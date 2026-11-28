@@ -10,6 +10,10 @@ Written in Rust with GTK4 + libadwaita: it starts fast and has no web runtime.
 The interface is available in English and Spanish and follows your system language
 (force it with `SWEEPR_LANG=en` or `SWEEPR_LANG=es`).
 
+## Preview
+
+<video src="./assets/preview.mp4" controls muted width="100%"></video>
+
 ## Features
 
 - Lists installed programs: APT/dpkg, Pacman, RPM, Flatpak, Snap and AppImages.
