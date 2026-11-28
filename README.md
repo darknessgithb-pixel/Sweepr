@@ -12,7 +12,7 @@ The interface is available in English and Spanish and follows your system langua
 
 ## Preview
 
-<video src="./assets/preview.mp4" controls muted width="100%"></video>
+<video src="https://raw.githubusercontent.com/darknessgithb-pixel/Sweepr/main/assets/preview.mp4" controls muted width="100%"></video>
 
 ## Features
 
