@@ -1,0 +1,17 @@
+[package]
+name = "sweepr"
+version = "0.4.0"
+edition = "2021"
+description = "Complete uninstaller and cleaner for Linux / Desinstalador y limpiador completo para Linux"
+license = "GPL-3.0-or-later"
+
+[dependencies]
+gtk = { package = "gtk4", version = "0.9" }
+adw = { package = "libadwaita", version = "0.7", features = ["v1_5"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true
